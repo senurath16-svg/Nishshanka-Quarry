@@ -1,0 +1,181 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nishshanka Quarry Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- App / Phone Support -->
+    <link rel="manifest" href="manifest.json">
+
+</head>
+
+
+<body>
+
+
+<div class="sidebar">
+
+    <h2>NISHSHANKA</h2>
+
+    <p>Quarry Management</p>
+
+
+    <button id="dashboardBtn">Dashboard</button>
+
+    <button id="loadsBtn">Loads</button>
+
+    <button id="customersBtn">Customers</button>
+
+    <button id="vehiclesBtn">Vehicles</button>
+
+    <button id="paymentsBtn">Payments</button>
+
+    <button id="reportsBtn">Reports</button>
+
+
+</div>
+
+
+
+
+<div class="main" id="main">
+
+
+    <h1>Dashboard</h1>
+
+
+    <div class="cards">
+
+
+        <div class="card">
+
+            <h3>Total Loads</h3>
+
+            <p id="totalLoads">0</p>
+
+        </div>
+
+
+
+        <div class="card">
+
+            <h3>Total Income</h3>
+
+            <p id="totalIncome">Rs. 0</p>
+
+        </div>
+
+
+
+        <div class="card">
+
+            <h3>Pending Payments</h3>
+
+            <p id="pendingPayments">Rs. 0</p>
+
+        </div>
+
+
+    </div>
+
+
+
+
+    <div class="recent">
+
+
+        <h2>Recent Loads</h2>
+
+
+        <table>
+
+
+            <thead>
+
+                <tr>
+
+                    <th>Date</th>
+
+                    <th>Load ID</th>
+
+                    <th>Customer</th>
+
+                    <th>Vehicle</th>
+
+                    <th>Amount</th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody id="loadTable">
+
+
+                <tr>
+
+                    <td colspan="5">
+                        No Records
+                    </td>
+
+                </tr>
+
+
+            </tbody>
+
+
+        </table>
+
+
+    </div>
+
+
+
+</div>
+
+
+
+
+<script src="app.js"></script>
+
+
+<!-- Service Worker -->
+<script>
+
+    if ("serviceWorker" in navigator) {
+
+        window.addEventListener("load", function () {
+
+            navigator.serviceWorker.register("sw.js")
+
+                .then(function () {
+
+                    console.log("Nishshanka App Ready");
+
+                })
+
+                .catch(function (error) {
+
+                    console.log("App setup error:", error);
+
+                });
+
+        });
+
+    }
+
+</script>
+
+
+</body>
+
+</html>
+```

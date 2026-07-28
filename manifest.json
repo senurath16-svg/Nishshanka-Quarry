@@ -1,0 +1,10 @@
+{
+  "name": "Nishshanka Quarry Management",
+  "short_name": "Nishshanka Quarry",
+  "start_url": "system.html",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020",
+  "description": "Nishshanka Quarry Management System",
+  "icons": []
+}
